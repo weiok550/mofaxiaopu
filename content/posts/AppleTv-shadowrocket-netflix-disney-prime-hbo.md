@@ -66,23 +66,31 @@ Shadowrocket 安装完成后，即使切回自己的大陆区 Apple ID，也不�
 - 有 9.9 元/月/60G 的试用套餐。
 - 有不限时流量套餐，流量用完为止。
 
-#### 1.2.3 ktm【<a href="/posts/ktm/" target="_blank" rel="noopener noreferrer" style="color:red">教程</a>】
+#### 1.2.3 westdata【<a href="/posts/westdata/" target="_blank" rel="noopener noreferrer" style="color:red">教程</a>】
 
 特点：
 
+- 官网在大陆网络环境下可以直接打开，新手相对友好。
+- 注册完就直接给5G的试用流量包（2天），相当自信的表现，用户体验很好
+- 相对稳定，可以看流媒体
+- 节点数量一般，订阅类型简单没套路（只有包月100G和包年1000G两种），有优惠券，价格有竞争力
+
+#### 1.2.4 ktm【<a href="/posts/ktm/" target="_blank" rel="noopener noreferrer" style="color:red">教程</a>】
+
+特点：
 - 官网在大陆网络环境下可以直接打开，新手相对友好。
 - 有性价比较高的中转流量套餐，流量给得比较多。
 - 比较适合对 IP 监测不是特别严格的流媒体或服务，例如推特、Google、YouTube、Apple TV（除了F1）等。
 - 节点数量一般，大约 16 个左右。
 
-#### 1.2.4 飞兔【<a href="/posts/feitu/" target="_blank" rel="noopener noreferrer" style="color:red">教程</a>】
+#### 1.2.5 飞兔【<a href="/posts/feitu/" target="_blank" rel="noopener noreferrer" style="color:red">教程</a>】
 
 特点：
 
 - 有时需要科学上网后才能打开官网购买套餐
-- 整体性价比较高
+- 整体性价比较高,可以看流媒体，流量适中
 - 节点数量一般
-- 可以购买不限时流量套餐
+- 可以购买不限时流量套餐（价格有竞争力）
 
 ### 1.3 配置 Shadowrocket 连接外网
 
