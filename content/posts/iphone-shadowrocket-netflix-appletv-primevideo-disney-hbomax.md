@@ -75,7 +75,7 @@ Shadowrocket 安装完成后，即使切回自己的大陆区 Apple ID，也不�
 - 相对稳定，可以看流媒体
 - 节点数量一般，订阅类型简单没套路（只有包月100G和包年1000G两种），有优惠券，价格有竞争力
 
-#### 1.2.4 ktm【<a href="/posts/ktm/" target="_blank" rel="noopener noreferrer" style="color:red">教程</a>】
+#### 1.2.4 qicloud【<a href="/posts/qicloud/" target="_blank" rel="noopener noreferrer" style="color:red">教程</a>】
 
 特点：
 - 官网在大陆网络环境下可以直接打开，新手相对友好。

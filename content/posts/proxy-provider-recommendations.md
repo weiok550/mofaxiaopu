@@ -2,11 +2,11 @@
 date = '2026-07-19T10:30:00+08:00'
 draft = false
 title = '机场服务推荐'
-description = '整理一些实际使用和筛选后体验还不错的机场服务，包括 TAG、vpn07、westdata、KTM、飞兔等。'
-summary = '整理一些实际使用和筛选后体验还不错的机场服务，包括 TAG、vpn07、KTM、westdata、飞兔等。'
-keywords = ['机场推荐', '机场服务', '机场流量', 'TAG 机场', 'vpn07','westdata', 'KTM 机场', '飞兔云', '代理流量']
+description = '整理一些实际使用和筛选后体验还不错的机场服务，包括 TAG、vpn07、westdata、qicloud、飞兔等。'
+summary = '整理一些实际使用和筛选后体验还不错的机场服务，包括 TAG、vpn07、qicloud、westdata、飞兔等。'
+keywords = ['机场推荐', '机场服务', '机场流量', 'TAG 机场', 'vpn07','westdata', 'qicloud 机场', '飞兔云', '代理流量']
 categories = ['网络工具教程']
-tags = ['机场流量', '代理工具', 'TAG', 'vpn07', 'westdata', 'KTM', '飞兔云']
+tags = ['机场流量', '代理工具', 'TAG', 'vpn07', 'westdata', 'qicloud', '飞兔云']
 +++
 
 下面是一些小编实际用过很多机场踩了很多坑后筛选出来体验还不错的机场服务。由于这类产品稳定性会随时间变化，建议大家一次不要购买太长周期的套餐。如果后续服务质量下降，也方便及时更换。小编也会做到及时更新，请各位保持关注。
@@ -42,7 +42,7 @@ tags = ['机场流量', '代理工具', 'TAG', 'vpn07', 'westdata', 'KTM', '飞�
 - 相对稳定，可以看流媒体
 - 节点数量一般，订阅类型简单没套路（只有包月100G和包年1000G两种），有优惠券，价格有竞争力
 
-### 2.4 ktm【<a href="/posts/ktm/" target="_blank" rel="noopener noreferrer" style="color:red">教程</a>】
+### 2.4 qicloud【<a href="/posts/qicloud/" target="_blank" rel="noopener noreferrer" style="color:red">教程</a>】
 
 特点：
 - 官网在大陆网络环境下可以直接打开，新手相对友好。

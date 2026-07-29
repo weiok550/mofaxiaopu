@@ -32,7 +32,7 @@ Clash Verge Rev 只是代理工具，想要正常使用，还需要购买可用�
 下面是一些小编实际用过很多机场踩了很多坑后筛选出来体验还不错的机场服务。由于这类产品稳定性会随时间变化，建议大家一次不要购买太长周期的套餐。如果后续服务质量下降，也方便及时更换。小编也会做到及时更新，请各位保持关注。
 
 
-### 2.1 TAG：<a href="/posts/tagss/" target="_blank" rel="noopener noreferrer" style="color:red">查看教程</a>
+### 2.1 TAG：<a href="/posts/tagss/" target="_blank" rel="noopener noreferrer" style="color:red">教程</a>
 
 特点：
 
@@ -43,7 +43,7 @@ Clash Verge Rev 只是代理工具，想要正常使用，还需要购买可用�
 - 价格略高，但服务质量不错，适合追求高质量线路的用户。
 - 支持定制线路。
 
-### 2.2 vpn07：<a href="/posts/vpn07/" target="_blank" rel="noopener noreferrer" style="color:red">查看教程</a>
+### 2.2 vpn07：<a href="/posts/vpn07/" target="_blank" rel="noopener noreferrer" style="color:red">教程</a>
 
 特点：
 
@@ -53,7 +53,7 @@ Clash Verge Rev 只是代理工具，想要正常使用，还需要购买可用�
 - 有 9.9 元/月/60G 的试用套餐。
 - 有不限时流量套餐，流量用完为止。
 
-### 2.3 KTM：<a href="/posts/ktm/" target="_blank" rel="noopener noreferrer" style="color:red">查看教程</a>
+### 2.3 qicloud：<a href="/posts/qicloud/" target="_blank" rel="noopener noreferrer" style="color:red">教程</a>
 
 特点：
 
@@ -62,7 +62,7 @@ Clash Verge Rev 只是代理工具，想要正常使用，还需要购买可用�
 - 比较适合对 IP 监测不是特别严格的流媒体或服务，例如推特、Google、YouTube、Apple TV（除了F1）等。
 - 节点数量一般，大约 16 个左右。
 
-### 2.4 飞兔：<a href="/posts/feitu/" target="_blank" rel="noopener noreferrer" style="color:red">查看教程</a>
+### 2.4 飞兔：<a href="/posts/feitu/" target="_blank" rel="noopener noreferrer" style="color:red">教程</a>
 
 特点：
 
