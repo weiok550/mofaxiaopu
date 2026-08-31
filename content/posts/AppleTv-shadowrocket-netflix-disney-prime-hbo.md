@@ -35,7 +35,7 @@ Shadowrocket 是苹果生态下最好用的网络代理工具。通过它，可�
 
 Shadowrocket 安装完成后，即使切回自己的大陆区 Apple ID，也不影响继续使用。只要不卸载，通常可以长期保留在设备里进行使用，并且该软件成熟度非常高， 两年不更新也没什么问题。实在想更新也可以择时再临时购买一次外区账号进行更新即可。
 
-这是小编最近发现的一个宝藏网站：<a href="https://www.mofapocket.com" target="_blank" rel="noopener noreferrer" style="color:red;font-weight:bold">魔法口袋</a>。我自己使用下来体验不错，首页就能找到小火箭。
+这是小编最近发现的一个宝藏网站：<a href="https://www.mofapocket.com/ref/S8v2Eyd" target="_blank" rel="noopener noreferrer" style="color:red;font-weight:bold">魔法口袋</a>。我自己使用下来体验不错，首页就能找到小火箭。
 
 ### 1.2 购买代理流量
 
@@ -172,7 +172,7 @@ Shadowrocket 安装完成后，即使切回自己的大陆区 Apple ID，也不�
 
 相比单纯的闲鱼散户，如果卖家还有独立网站，通常会更靠谱一些。如果网站底部还有合法备案信息，可信度会更高。
 
-我近期使用下来比较推荐的网站是：<a href="https://www.mofapocket.com" target="_blank" rel="noopener noreferrer" style="color:red;font-weight:bold">魔法口袋</a>。
+我近期使用下来比较推荐的网站是：<a href="https://www.mofapocket.com/ref/S8v2Eyd" target="_blank" rel="noopener noreferrer" style="color:red;font-weight:bold">魔法口袋</a>。
 
 根据网站底部「关于我们」的介绍，它应该也是由踩过不少坑的前辈搭建的。支付方式支持支付宝和微信，购买后一般会自动发号。特殊情况下如果没有自动发号，也可以联系客服处理。
 
