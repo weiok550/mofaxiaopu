@@ -65,6 +65,7 @@ Shadowrocket 安装完成后，即使切回自己的大陆区 Apple ID，也不�
 - 节点数量多，覆盖 70+ 国家和地区。
 - 有 9.9 元/月/60G 的试用套餐。
 - 有不限时流量套餐，流量用完为止。
+- 内部节点类型较多，如果看youtube、x、google、apple tv（直播除外）等对ip要求不高的可以选择极速类型节点，如果看netflix、disney等流媒体建议用直连型节点。
 
 #### 1.2.3 westdata【<a href="/posts/westdata/" target="_blank" rel="noopener noreferrer" style="color:red">教程</a>】
 
