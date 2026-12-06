@@ -50,6 +50,7 @@ tags = ['飞兔云', '机场流量', 'Shadowrocket', '小火箭', 'Clash Meta', 
 - Stash
 - Quantumult X
 - Surge
+- Passwall
 
 购买流量套餐后可按以下步骤获取订阅链接：
 

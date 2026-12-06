@@ -57,6 +57,8 @@ vpn07 不是一个适合新手使用的代理流量服务。它的官网在大�
 - Stash
 - Quantumult X
 - Surge
+- Passwall
+
 
 购买流量套餐后可按以下步骤获取订阅链接：
 

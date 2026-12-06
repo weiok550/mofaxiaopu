@@ -60,6 +60,7 @@ qicloud 是一个相对适合新手使用的代理流量服务。它的官网在
 - Stash
 - Quantumult X
 - Surge
+- Passwall
 
 ![qicloud 获取订阅链接页面截图 1](/images/qi-3.0-getlink.jpg)
 

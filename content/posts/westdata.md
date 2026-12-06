@@ -51,5 +51,7 @@ westdata 是一个相对适合新手使用的代理流量服务。它的官网�
 - Stash
 - Quantumult X
 - Surge
+- Passwall
+
 
 
